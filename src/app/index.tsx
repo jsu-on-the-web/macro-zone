@@ -1,20 +1,12 @@
-import { Text, View, StyleSheet } from "react-native";
+import { Text, ScrollView } from "react-native";
 import { globalStyles } from "@/styles/global";
+import HomeHeader from "@/components/HomeHeader";
 
-export default function Index() {
+export default function HomeScreen() {
   return (
-    <View style={globalStyles.container}>
-      <Text style={globalStyles.title}>Welcome to Macro Zone!</Text>
-      <Text style={styles.date}>TODO: Add date check function here</Text>
-    </View>
+    <ScrollView style={globalStyles.container}>
+      <Text style={globalStyles.title}>MacroZone</Text>
+      <HomeHeader />
+    </ScrollView>
   );
 }
-
-const styles = StyleSheet.create({
-  date: {
-    fontSize: 14,
-    color: "#a0a0b0",
-    marginTop: 4,
-    marginBottom: 30,
-  },
-});
